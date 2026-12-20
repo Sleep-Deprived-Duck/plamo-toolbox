@@ -17,3 +17,9 @@ Clamshell lid with 2 locking latches
 <img width="1294" height="808" alt="image" src="https://github.com/user-attachments/assets/fc0b8b38-83a0-4049-bee4-bc37195f73bd" />
 
 
+
+BOM:
+| Item	| Qty	| Supplier	| Cost/item	| Total Cost	| link |
+| :---: | :--- | :--- | :--- | :--- | :--- |
+| PLA	| 1	| Build It Full	| $18.00	| $18.00	| https://builditfull.com/site/product/dj-pla-filament-1-75mm-1kg/ |
+| Estimated total shipping	| 1	|	|	| $0.00	| |
