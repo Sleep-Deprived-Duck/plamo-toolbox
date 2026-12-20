@@ -32,7 +32,7 @@ Decided to get started on the dimensions first, by referencing some existing des
 
 ![image](https://halflife.hackclub-assets.com/sessions/jFcqnyfCgFHMycfuvGRyaq1Je6KCKoY0/b60662857e5ecb69fa7fd3ab21fa7b66b40983a1cb9d8affa7b25ec2fb736624.png)
 
-However, I want my box to be closer to a stackable style where everything faces up.
+However, I want my box to be closer to a stackable style where everything faces up. 
 
 Box sketch:
 ![image](https://halflife.hackclub-assets.com/sessions/jFcqnyfCgFHMycfuvGRyaq1Je6KCKoY0/3740ea222140079ef79703d905bbf78d33158bb42603d4134a6a65b77b3d2f2f.png)

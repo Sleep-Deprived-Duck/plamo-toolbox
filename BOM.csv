@@ -1,2 +1,3 @@
 Item,Qty,Supplier,Cost/item,Total Cost,link
+PLA,1,self,$0.10,$0.10,
 Estimated total shipping,1,,,$0.00,
